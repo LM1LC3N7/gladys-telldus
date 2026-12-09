@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Trademark notice: Telldus and its logo are trademarks of Telldus Technologies AB (no logo on the cover: its terms forbid using trademarks without written approval)
@@ -40,6 +42,7 @@ the notes of the version's GitHub Release.
   429 / 5xx, bounded answers, the "Test the connection", "Request local
   access" and "Finish local access" buttons.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-telldus/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-telldus/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-telldus/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-telldus/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-telldus/releases/tag/v0.1.1
