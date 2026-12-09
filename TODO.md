@@ -60,3 +60,4 @@ up to date at the end of every milestone.
   only places a stop kept across a restart, bounded to 2 minutes.
 - The test button may lift a refusal by a success, not more often than the
   mode's minimum interval (60 s Live, 10 s local).
+- Official logo (rule of Louis 2026-12-05): forbidden. https://telldus.com/policies/terms-of-service section 1.3: trademarks (varumärken), images and graphics may not be copied or used without written approval of Telldus Technologies AB. Owner read there and in the footer: Telldus Technologies AB. Mention only.

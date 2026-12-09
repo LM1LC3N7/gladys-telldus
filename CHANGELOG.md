@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice: Telldus and its logo are trademarks of Telldus Technologies AB (no logo on the cover: its terms forbid using trademarks without written approval)
+
 ## [0.1.2] - 2026-12-04
 
 ### Security

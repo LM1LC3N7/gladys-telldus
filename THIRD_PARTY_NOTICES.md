@@ -22,3 +22,7 @@ request-token exchange of the local API (`PUT /api/token` with `app`, then
 the OAuth 1 signature is written here from RFC 5849 (no library), every
 answer is bounded and checked, and the local token is renewed only a week
 before it expires.
+
+## Trademarks
+
+Telldus and its logo are trademarks of Telldus Technologies AB. This integration is unofficial, is not affiliated with Telldus and is not endorsed or sponsored by Telldus Technologies AB.

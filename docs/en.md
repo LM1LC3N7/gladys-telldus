@@ -4,7 +4,7 @@ Brings the 433 MHz devices and sensors of your TellStick into Gladys: on/off
 plugs and receivers (Nexa, Proove, Chacon...), dimmers, and the temperature
 and humidity sensors the TellStick hears. Through **Telldus Live** (the
 cloud, with API keys of your own) or the **local API** of a TellStick ZNet or
-Net v2. Unofficial integration, not affiliated with Telldus. It was never
+Net v2. Telldus and its logo are trademarks of Telldus Technologies AB. This integration is unofficial, is not affiliated with Telldus and is not endorsed or sponsored by Telldus Technologies AB. It was never
 tested with a real device: please report what works and what does not.
 
 ## Connection

@@ -4,8 +4,7 @@ Amène dans Gladys les appareils et capteurs 433 MHz de votre TellStick :
 prises et récepteurs marche/arrêt (Nexa, Proove, Chacon…), variateurs, et
 les capteurs de température et d’humidité que la TellStick entend. Par
 **Telldus Live** (le cloud, avec vos propres clés d’API) ou par l’**API
-locale** d’une TellStick ZNet ou Net v2. Intégration non officielle, sans lien
-avec Telldus. Jamais testée avec un vrai appareil : dites-nous ce qui marche
+locale** d’une TellStick ZNet ou Net v2. Telldus et son logo sont des marques de Telldus Technologies AB. Cette intégration est non officielle, sans lien avec Telldus ni approuvée par Telldus Technologies AB. Jamais testée avec un vrai appareil : dites-nous ce qui marche
 et ce qui ne marche pas.
 
 ## Connexion
